@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Barber Shop | Fade & Blade</title>
+  <meta name="description" content="Барбър шоп – подстрижки, брада, fade. Запази час онлайн или по телефона." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Bar -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <div class="topbar__left">
+        <span class="pill">📍 Berlin</span>
+        <span class="muted">Walk-ins welcome • Online booking</span>
+      </div>
+      <div class="topbar__right">
+        <a class="toplink" href="tel:+49123456789">📞 +49 123 456 789</a>
+        <a class="toplink" href="#contact">🕒 Раб. време</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <header class="nav">
+    <div class="container nav__inner">
+      <a class="brand" href="#home" aria-label="Начало">
+        <span class="brand__mark">FB</span>
+        <span class="brand__text">
+          <strong>Fade & Blade</strong>
+          <small>Barber Shop</small>
+        </span>
+      </a>
+
+      <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="menu" id="menu">
+        <a href="#services">Услуги</a>
+        <a href="#gallery">Галерия</a>
+        <a href="#pricing">Цени</a>
+        <a href="#reviews">Отзиви</a>
+        <a href="#contact">Контакт</a>
+        <a class="btn btn--sm" href="#book">Запази час</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="hero">
+    <div class="container hero__grid">
+      <section class="hero__content">
+        <div class="badge">★ 4.9 / 5 • 300+ клиента</div>
+        <h1>Fresh Fade. Clean Beard. <span class="accent">Premium</span> vibe.</h1>
+        <p class="lead">
+          Барбър шоп за мъже, които искат детайла: fade, beard shaping, hot towel.
+          Влизаш, излизаш нов човек.
+        </p>
+
+        <div class="hero__cta">
+          <a class="btn" href="#book">Запази час</a>
+          <a class="btn btn--ghost" href="#services">Виж услугите</a>
+        </div>
+
+        <div class="hero__meta">
+          <div class="meta">
+            <span class="meta__k">⏱️</span>
+            <span class="meta__v"><strong>30–45 мин</strong><small>средна услуга</small></span>
+          </div>
+          <div class="meta">
+            <span class="meta__k">💳</span>
+            <span class="meta__v"><strong>Карта/Кеш</strong><small>без изненади</small></span>
+          </div>
+          <div class="meta">
+            <span class="meta__k">🧼</span>
+            <span class="meta__v"><strong>Чисто</strong><small>hygiene-first</small></span>
+          </div>
+        </div>
+      </section>
+
+      <aside class="hero__card">
+        <div class="hero__image" role="img" aria-label="Barber shop background"></div>
+        <div class="hero__cardBody">
+          <h3>Промо тази седмица</h3>
+          <p class="muted">Haircut + Beard + Hot towel</p>
+          <div class="priceRow">
+            <span class="price">€39</span>
+            <span class="muted">вместо €49</span>
+          </div>
+          <a class="btn btn--block" href="#book">Вземи промо</a>
+          <small class="tiny muted">*Ограничени часове. Питай за наличност.</small>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Trust -->
+  <section class="trust">
+    <div class="container trust__grid">
+      <div class="trust__item">
+        <strong>10+ години</strong>
+        <span class="muted">опит</span>
+      </div>
+      <div class="trust__item">
+        <strong>Fade специалист</strong>
+        <span class="muted">skin/low/mid/high</span>
+      </div>
+      <div class="trust__item">
+        <strong>Beard shaping</strong>
+        <span class="muted">knife/razor</span>
+      </div>
+      <div class="trust__item">
+        <strong>Точност</strong>
+        <span class="muted">без чакане</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Услуги</h2>
+        <p class="muted">Ясни пакети. Перфектен детайл. Нула компромис.</p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card__top">
+            <h3>Haircut (Fade)</h3>
+            <span class="tag">30–40 мин</span>
+          </div>
+          <p class="muted">Консултация, измиване (по желание), styling.</p>
+          <ul class="list">
+            <li>Skin/low/mid/high fade</li>
+            <li>Line-up + finishing</li>
+            <li>Styling продукт</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card__top">
+            <h3>Beard Trim</h3>
+            <span class="tag">20–30 мин</span>
+          </div>
+          <p class="muted">Оформяне, контури, грижа и масло.</p>
+          <ul class="list">
+            <li>Razor outline</li>
+            <li>Beard shaping</li>
+            <li>Hot towel (опция)</li>
+          </ul>
+        </article>
+
+        <article class="card card--featured">
+          <div class="card__top">
+            <h3>Combo: Haircut + Beard</h3>
+            <span class="tag tag--dark">Най-популярно</span>
+          </div>
+          <p class="muted">Пълен пакет за максимално чиста визия.</p>
+          <ul class="list">
+            <li>Fade + line-up</li>
+            <li>Beard shaping + razor</li>
+            <li>Hot towel finishing</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <div class="card__top">
+            <h3>Kids Cut</h3>
+            <span class="tag">20–30 мин</span>
+          </div>
+          <p class="muted">Спокойно и бързо, подходящо за деца.</p>
+          <ul class="list">
+            <li>Класическа подстрижка</li>
+            <li>Лек fade (по желание)</li>
+            <li>Styling</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Gallery -->
+  <section id="gallery" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Галерия</h2>
+        <p class="muted">Сменяш снимките лесно – показвам ти къде.</p>
+      </div>
+
+      <div class="gallery">
+        <div class="shot shot--1"></div>
+        <div class="shot shot--2"></div>
+        <div class="shot shot--3"></div>
+        <div class="shot shot--4"></div>
+        <div class="shot shot--5"></div>
+        <div class="shot shot--6"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pricing -->
+  <section id="pricing" class="section">
+    <div class="container">
+      <div class="section__head">
+        <h2>Цени</h2>
+        <p class="muted">Прозрачно. Без скрити такси.</p>
+      </div>
+
+      <div class="pricing">
+        <div class="priceCard">
+          <h3>Haircut</h3>
+          <p class="priceCard__price">€25</p>
+          <p class="muted">Fade / Classic</p>
+          <a class="btn btn--ghost btn--block" href="#book">Запази</a>
+        </div>
+
+        <div class="priceCard priceCard--best">
+          <div class="ribbon">Best value</div>
+          <h3>Combo</h3>
+          <p class="priceCard__price">€35</p>
+          <p class="muted">Haircut + Beard</p>
+          <a class="btn btn--block" href="#book">Запази</a>
+        </div>
+
+        <div class="priceCard">
+          <h3>Beard</h3>
+          <p class="priceCard__price">€18</p>
+          <p class="muted">Trim + Razor</p>
+          <a class="btn btn--ghost btn--block" href="#book">Запази</a>
+        </div>
+
+        <div class="priceCard">
+          <h3>Kids</h3>
+          <p class="priceCard__price">€18</p>
+          <p class="muted">до 12 г.</p>
+          <a class="btn btn--ghost btn--block" href="#book">Запази</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section id="reviews" class="section section--alt">
+    <div class="container">
+      <div class="section__head">
+        <h2>Отзиви</h2>
+        <p class="muted">Сложи реални цитати от Google Reviews.</p>
+      </div>
+
+      <div class="reviews">
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>“Най-добрият fade в квартала. Чисто, точно, без чакане.”</p>
+          <span class="muted">— Martin K.</span>
+        </article>
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>“Брадата ми никога не е изглеждала по-добре. Hot towel е топ.”</p>
+          <span class="muted">— Georgi P.</span>
+        </article>
+        <article class="review">
+          <div class="stars">★★★★★</div>
+          <p>“Професионално отношение и супер атмосфера. Препоръчвам!”</p>
+          <span class="muted">— Alex S.</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Booking -->
+  <section id="book" class="section">
+    <div class="container book">
+      <div class="book__left">
+        <h2>Запази час</h2>
+        <p class="muted">
+          Попълни формата и ще ти потвърдим. Или директно ни пиши в WhatsApp / звънни.
+        </p>
+
+        <div class="quick">
+          <a class="chip" href="tel:+49123456789">📞 Обади се</a>
+          <a class="chip" target="_blank" rel="noopener" href="https://wa.me/49123456789?text=Здравейте!%20Искам%20час%20за%20подстрижка.">💬 WhatsApp</a>
+          <a class="chip" href="mailto:booking@fadeandblade.com?subject=Запазване%20на%20час&body=Здравейте,%0A%0AИскам%20да%20запазя%20час%20за:%20(услуга)%0AДата:%20%0AЧас:%20%0AИме:%20%0AТелефон:%20%0A%0AБлагодаря!">✉️ Email</a>
+        </div>
+
+        <ul class="list list--compact">
+          <li><strong>Адрес:</strong> Example Straße 12, 10115 Berlin</li>
+          <li><strong>Раб. време:</strong> Пн–Сб 10:00–19:00 • Нд почивка</li>
+          <li><strong>Плащане:</strong> Кеш / Карта</li>
+        </ul>
+      </div>
+
+      <form class="form" id="bookingForm" autocomplete="on">
+        <div class="form__row">
+          <label>
+            Име
+            <input required name="name" type="text" placeholder="Напр. Пламен" />
+          </label>
+          <label>
+            Телефон
+            <input required name="phone" type="tel" placeholder="+49 ..." />
+          </label>
+        </div>
+
+        <label>
+          Услуга
+          <select required name="service">
+            <option value="" selected disabled>Избери услуга</option>
+            <option>Haircut (Fade)</option>
+            <option>Beard Trim</option>
+            <option>Combo: Haircut + Beard</option>
+            <option>Kids Cut</option>
+          </select>
+        </label>
+
+        <div class="form__row">
+          <label>
+            Дата
+            <input required name="date" type="date" />
+          </label>
+          <label>
+            Час
+            <input required name="time" type="time" />
+          </label>
+        </div>
+
+        <label>
+          Бележка (по желание)
+          <textarea name="note" rows="4" placeholder="Напр. low fade, брада къса..."></textarea>
+        </label>
+
+        <button class="btn btn--block" type="submit">Изпрати заявка</button>
+        <p class="tiny muted" id="formHint">
+          *Формата не праща към сървър — ще отвори готово съобщение за WhatsApp/Email.
+        </p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Contact / Map -->
+  <section id="contact" class="section section--alt">
+    <div class="container contact">
+      <div class="contact__left">
+        <h2>Контакт</h2>
+        <p class="muted">Намери ни лесно. Паркинг на улицата (където е позволено).</p>
+
+        <div class="contact__grid">
+          <div class="infoBox">
+            <strong>Телефон</strong>
+            <a href="tel:+49123456789">+49 123 456 789</a>
+          </div>
+          <div class="infoBox">
+            <strong>Email</strong>
+            <a href="mailto:booking@fadeandblade.com">booking@fadeandblade.com</a>
+          </div>
+          <div class="infoBox">
+            <strong>Адрес</strong>
+            <span>Example Straße 12, Berlin</span>
+          </div>
+          <div class="infoBox">
+            <strong>Instagram</strong>
+            <a target="_blank" rel="noopener" href="https://instagram.com/">@fadeandblade</a>
+          </div>
+        </div>
+
+        <div class="socialRow">
+          <a class="btn btn--ghost" target="_blank" rel="noopener" href="https://instagram.com/">Instagram</a>
+          <a class="btn btn--ghost" target="_blank" rel="noopener" href="https://tiktok.com/">TikTok</a>
+          <a class="btn btn--ghost" target="_blank" rel="noopener" href="https://facebook.com/">Facebook</a>
+        </div>
+      </div>
+
+      <div class="mapWrap">
+        <!-- Смени линка с твоя Google Maps embed -->
+        <iframe
+          title="Google Map"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          src="https://www.google.com/maps?q=Berlin&output=embed">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="brand__mark brand__mark--sm">FB</span>
+        <div>
+          <strong>Fade & Blade</strong>
+          <small class="muted">© <span id="year"></span> Всички права запазени.</small>
+        </div>
+      </div>
+      <div class="footer__links">
+        <a href="#services">Услуги</a>
+        <a href="#pricing">Цени</a>
+        <a href="#contact">Контакт</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
